@@ -13,7 +13,7 @@ This is the official implementation of ReNF: Rethinking the Design of Neural Lon
 
 **ReNF has been accepted by ICML2026.**
 
-**(The model was upgraded a little bit after the version in the paper, feel free to contact me if any problems reproducing it.)**
+**We further observe that our model can be interpreted as a looped neural network with intermediate supervision**
 
 ## Quick Start
 
