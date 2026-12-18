@@ -15,6 +15,10 @@ This is the official implementation of ReNF: Rethinking the Design of Neural Lon
 
 **We further observe that our model can be interpreted as a looped neural network with intermediate supervision**
 
+## Follow-up Research
+
+Our follow-up study, [**FCIG: Learning to Forecast on Convolution-Induced Geometry**](https://github.com/Luoauoa/FCIG), connects delay-coordinate embedding and Koopman theory with neural forecasting. Using the BDO backbone, FCIG learns coordinates for prediction whose temporal geometry can be analyzed.
+
 ## Quick Start
 
 1. **Download datasets** from [Google Drive](https://drive.google.com/file/d/1l51QsKvQPcqILT3DwfjCgx8Dsg2rpjot/view?usp=drive_link) or [Baidu Cloud](https://pan.baidu.com/s/11AWXg1Z6UwjHzmto4hesAA?pwd=9qjr)
